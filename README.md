@@ -1,41 +1,36 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=760&lines=Hi%2C+I'm+colbas007;Desktop+and+systems+developer;C%2B%2B+%7C+Python+%7C+JavaScript+%7C+Kotlin" alt="Typing SVG" />
+<a href="https://www.youtube.com/watch?v=r9Cu9NKN2LA">
+  <img src="./assets/wazzup-beijing.gif" alt="Wazzup Beijing — ночной заезд" width="640" />
+</a>
 
 <h1>POXUI</h1>
 
-<p>
-  <strong>Разработчик desktop-приложений, системных утилит и multi-agent инструментов.</strong>
-</p>
+<p><strong>DESKTOP · SYSTEMS · AUTOMATION · AI</strong></p>
+<p>Создаю инструменты, которые ускоряют работу и дают больше контроля.</p>
 
 <p>
   <a href="https://github.com/colbas007">
-    <img src="https://img.shields.io/badge/GitHub-colbas007-181717?style=for-the-badge&logo=github" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GITHUB-colbas007-15191F?style=for-the-badge&logo=github&logoColor=FF453A" alt="GitHub" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=colbas007&color=blueviolet&style=for-the-badge" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=colbas007&color=FF453A&style=for-the-badge&label=PROFILE%20VIEWS" alt="Profile views" />
 </p>
 
 </div>
 
-<p align="center">
-  <a href="https://www.youtube.com/watch?v=r9Cu9NKN2LA">
-    <img src="./assets/wazzup-beijing.gif" alt="Wazzup Beijing — смотреть на YouTube" width="640" />
-  </a>
-</p>
+---
 
-## О себе
+## 🏎️ Что создаю
 
-Я создаю инструменты, которые делают работу с компьютером быстрее и удобнее:
+| НАПРАВЛЕНИЕ | ФОКУС |
+|:--|:--|
+| **01 / SYSTEMS** | Desktop-приложения и системные утилиты |
+| **02 / AUTOMATION** | Удалённое управление, автоматизация, MCP и multi-agent инструменты |
+| **03 / VISION** | Компьютерное зрение, анализ данных и интеграции |
+| **04 / BACKEND** | Backend-сервисы, CLI-инструменты и локальные AI-агенты |
 
-- desktop-приложения и системные утилиты;
-- удаленное управление и автоматизация;
-- multi-agent и MCP-системы;
-- компьютерное зрение, анализ данных и интеграции;
-- backend-сервисы, CLI-инструменты и локальные AI-агенты.
-
-## Технологии
+## 🧰 Технологии
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cpp,python,javascript,nodejs,kotlin,docker,cmake,html,git,github,vscode&perline=6" alt="Tech stack" />
 </p>
-
