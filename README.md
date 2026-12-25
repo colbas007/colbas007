@@ -2,7 +2,7 @@
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=760&lines=Hi%2C+I'm+colbas007;Desktop+and+systems+developer;C%2B%2B+%7C+Python+%7C+JavaScript+%7C+Kotlin" alt="Typing SVG" />
 
-<h1>colbas007</h1>
+<h1>POXUI</h1>
 
 <p>
   <strong>Разработчик desktop-приложений, системных утилит и multi-agent инструментов.</strong>
