@@ -16,6 +16,10 @@
   <img src="https://komarev.com/ghpvc/?username=colbas007&color=FF453A&style=for-the-badge&label=PROFILE%20VIEWS" alt="Profile views" />
 </p>
 
+<!-- PUBLIC_LOC_STATS:START -->
+<p><strong>🏁 Кодовой пробег: 7 473 строки кода</strong><br /><sub>непустые строки в публичных репозиториях · обновлено 2026-12-25 UTC</sub></p>
+<!-- PUBLIC_LOC_STATS:END -->
+
 </div>
 
 ---
