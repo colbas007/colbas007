@@ -17,6 +17,12 @@
 
 </div>
 
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=r9Cu9NKN2LA">
+    <img src="https://img.youtube.com/vi/r9Cu9NKN2LA/hqdefault.jpg" alt="Смотреть Wazzup Beijing на YouTube" width="640" />
+  </a>
+</p>
+
 ## О себе
 
 Я создаю инструменты, которые делают работу с компьютером быстрее и удобнее:
