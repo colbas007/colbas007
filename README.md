@@ -6,7 +6,7 @@
 
 <h1>POXUI</h1>
 
-<p><strong>DESKTOP · SYSTEMS · AUTOMATION · AI</strong></p>
+<p><strong>DESKTOP · SYSTEMS · AUTOMATION</strong></p>
 <p>Создаю инструменты, которые ускоряют работу и дают больше контроля.</p>
 
 <p>
