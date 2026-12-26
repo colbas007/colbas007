@@ -17,7 +17,7 @@
 </p>
 
 <!-- PUBLIC_LOC_STATS:START -->
-<p><strong>7 636 строк говнокода</strong></p>
+<p><strong>7 618 строк говнокода</strong></p>
 <!-- PUBLIC_LOC_STATS:END -->
 
 </div>
