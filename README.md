@@ -29,3 +29,9 @@
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cpp,python,javascript,nodejs,kotlin,docker,cmake,html,git,github,vscode&perline=6" alt="Tech stack" />
 </p>
+
+<p align="center">
+  <img src="./assets/nvidia.svg" alt="NVIDIA RTX 5090" width="96" height="96" />
+  <br />
+  <strong>RTX 5090</strong>
+</p>
