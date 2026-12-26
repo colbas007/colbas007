@@ -27,11 +27,6 @@
 ## 🧰 Технологии
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,python,javascript,nodejs,kotlin,docker,cmake,html,git,github,vscode&perline=6" alt="Tech stack" />
-</p>
-
-<p align="center">
-  <a href="https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5080/">
-    <img src="assets/rtx-5080-pny-2x1.png" alt="PNY GeForce RTX 5080 EPIC-X triple-fan graphics card" width="63" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=cpp,python,javascript,nodejs,kotlin,docker&perline=6" alt="Tech stack" /><br />
+  <img src="https://skillicons.dev/icons?i=cmake,html,git,github,vscode&perline=5" alt="Additional tech stack icons" />&ensp;<a href="https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5080/"><img src="assets/rtx-5080-pny-2x1.png" alt="PNY GeForce RTX 5080 EPIC-X triple-fan graphics card" width="96" /></a>
 </p>
