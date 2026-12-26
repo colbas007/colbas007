@@ -17,7 +17,7 @@
 </p>
 
 <!-- PUBLIC_LOC_STATS:START -->
-<p><strong>🏁 Кодовой пробег: 7 636 строк кода</strong><br /><sub>непустые строки в публичных репозиториях · обновлено 2026-12-25 UTC</sub></p>
+<p><strong>7 636 строк говнокода</strong></p>
 <!-- PUBLIC_LOC_STATS:END -->
 
 </div>

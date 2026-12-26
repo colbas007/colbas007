@@ -6,7 +6,6 @@ import os
 import subprocess
 import tempfile
 import urllib.request
-from datetime import datetime, timezone
 from pathlib import Path, PurePosixPath
 
 
@@ -26,19 +25,6 @@ IGNORED_DIRECTORIES = {
     "obj", "out", "target", "third_party", "vendor", "venv",
 }
 IGNORED_SUFFIXES = (".min.js", ".min.css")
-
-
-def line_word(total):
-    last_two_digits = total % 100
-    if 11 <= last_two_digits <= 14:
-        return "строк"
-
-    last_digit = total % 10
-    if last_digit == 1:
-        return "строка"
-    if 2 <= last_digit <= 4:
-        return "строки"
-    return "строк"
 
 
 def github_json(url):
@@ -143,7 +129,7 @@ def calculate_total(repositories):
     return total
 
 
-def update_readme(readme_path, total, updated_at):
+def update_readme(readme_path, total):
     readme = readme_path.read_text(encoding="utf-8")
     if readme.count(START_MARKER) != 1 or readme.count(END_MARKER) != 1:
         raise RuntimeError("README must contain exactly one pair of LOC stat markers")
@@ -156,10 +142,7 @@ def update_readme(readme_path, total, updated_at):
     formatted_total = f"{total:,}".replace(",", " ")
     replacement = (
         f"{START_MARKER}\n"
-        f"<p><strong>🏁 Кодовой пробег: {formatted_total} "
-        f"{line_word(total)} кода</strong>"
-        f"<br /><sub>непустые строки в публичных репозиториях · "
-        f"обновлено {updated_at} UTC</sub></p>\n"
+        f"<p><strong>{formatted_total} строк говнокода</strong></p>\n"
         f"{END_MARKER}"
     )
     updated = (
@@ -189,11 +172,7 @@ def main():
 
     if not arguments.dry_run:
         readme_path = Path(__file__).resolve().parent.parent / "README.md"
-        update_readme(
-            readme_path,
-            total,
-            datetime.now(timezone.utc).date().isoformat(),
-        )
+        update_readme(readme_path, total)
 
 
 if __name__ == "__main__":
