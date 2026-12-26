@@ -31,9 +31,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/">
-    <img src="assets/rtx-5090-pny.png" alt="PNY RTX 5090 graphics card, top view" width="96" />
+  <a href="https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5080/">
+    <img src="assets/rtx-5080-pny-card.png" alt="PNY GeForce RTX 5080 EPIC-X triple-fan graphics card" width="96" />
   </a>
-  <br />
-  <strong>RTX 5090</strong>
 </p>
