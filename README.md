@@ -32,6 +32,6 @@
 
 <p align="center">
   <a href="https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5080/">
-    <img src="assets/rtx-5080-pny-card.png" alt="PNY GeForce RTX 5080 EPIC-X triple-fan graphics card" width="56" />
+    <img src="assets/rtx-5080-pny-wide.png" alt="PNY GeForce RTX 5080 EPIC-X triple-fan graphics card" width="56" />
   </a>
 </p>
