@@ -32,7 +32,7 @@
 
 <p align="center">
   <a href="https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/">
-    <img src="https://www.nvidia.com/content/dam/en-zz/Solutions/geforce/graphic-cards/50-series/rtx-5090/geforce-rtx-5090-gallery-shot-3-ari.jpg" alt="RTX 5090 graphics card" width="96" />
+    <img src="assets/rtx-5090-pny.png" alt="PNY RTX 5090 graphics card, top view" width="96" />
   </a>
   <br />
   <strong>RTX 5090</strong>
